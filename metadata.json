@@ -1,0 +1,5 @@
+{
+  "name": "GitHub Connector",
+  "description": "An app to connect and interact with your GitHub account using OAuth.",
+  "requestFramePermissions": []
+}
